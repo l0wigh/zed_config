@@ -1,23 +1,11 @@
-// Zed keymap
-//
-// For information on binding keys, see the Zed
-// documentation: https://zed.dev/docs/key-bindings
-//
-// To see the default key bindings run `zed: open default keymap`
-// from the command palette.
 [
-	{
-		"context": "Workspace",
-		"bindings": {
-			"Z Z": "pane::CloseActiveItem",
-		},
-	},
 	{
 		"context": "Workspace && !Editor",
 		"bindings": {
 			"space e": "project_panel::Toggle",
 			"space m c": "workspace::CloseAllDocks",
 			"space :": "workspace::ToggleBottomDock",
+			"Z Z": "pane::CloseActiveItem",
 		},
 	},
 	{
@@ -130,14 +118,30 @@
 			"ctrl-w k": "workspace::ActivatePaneDown",
 			"ctrl-w l": "workspace::ActivatePaneUp",
 			"ctrl-w m": "workspace::ActivatePaneRight",
+			"ctrl-right": "pane::ActivateNextItem",
+			"ctrl-left": "pane::ActivatePreviousItem",
 		},
 	},
 	{
-		"context": "GitPanel && !editing",
+		"context": "GitPanel && vim_mode == normal",
 		"bindings": {
 			"space g g": "git_panel::Toggle",
 			"k": "menu::SelectNext",
 			"l": "menu::SelectPrevious",
+			"a": "git::StageAll",
+			"A": "git::UnstageAll",
+			"c": "git_panel::FocusEditor",
+			"P": "git::Push",
+			"p": "git::Pull",
+		},
+	},
+	{
+		"context": "GitPanel > Editor && vim_mode == normal",
+		"bindings": {
+			"enter": "git::Commit",
+			"escape": ["workspace::SendKeystrokes", "space g g space g g"],
+			"P": "git::Push",
+			"p": "git::Pull",
 		},
 	},
 ]
