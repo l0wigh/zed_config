@@ -1,6 +1,6 @@
 [
 	{
-		"context": "Workspace && !Editor",
+		"context": "Workspace && !Editor && !Terminal",
 		"bindings": {
 			"space e": "project_panel::Toggle",
 			"space m c": "workspace::CloseAllDocks",
@@ -9,20 +9,20 @@
 		},
 	},
 	{
-		"context": "Editor && (showing_code_actions || showing_completions)",
+		"context": "Editor && (showing_code_actions || showing_completions) && !Terminal",
 		"bindings": {
 			"tab": "editor::ContextMenuNext",
 			"shift-tab": "editor::ContextMenuPrevious",
 		},
 	},
 	{
-		"context": "vim_mode == insert",
+		"context": "vim_mode == insert && !Terminal",
 		"bindings": {
 			"j k": ["workspace::SendKeystrokes", "escape"],
 		},
 	},
 	{
-		"context": "vim_mode == normal",
+		"context": "vim_mode == normal && !Terminal",
 		"bindings": {
 			"j": "vim::Left",
 			"k": "vim::Down",
@@ -44,6 +44,7 @@
 			"space l p": "editor::GoToPreviousDiagnostic",
 			"space l s": "outline::Toggle",
 			"space l f": "editor::Format",
+			"space l P": "diagnostics::Deploy",
 
 			"space b c": "pane::CloseActiveItem",
 			"space b b": "tab_switcher::ToggleAll",
@@ -54,13 +55,13 @@
 			"space g g": "git_panel::Toggle",
 
 			"space /": "editor::ToggleComments",
-			"space :": "workspace::NewTerminal",
+			"space :": "terminal_panel::Toggle",
 			"space e": "project_panel::Toggle",
 			"space m c": "workspace::CloseAllDocks",
 		},
 	},
 	{
-		"context": "vim_mode == visual",
+		"context": "vim_mode == visual && !Terminal",
 		"bindings": {
 			"j": "vim::Left",
 			"k": "vim::Down",
@@ -80,7 +81,7 @@
 		},
 	},
 	{
-		"context": "ProjectPanel && !editing",
+		"context": "ProjectPanel && !editing && !Terminal",
 		"bindings": {
 			"k": "menu::SelectNext",
 			"l": "menu::SelectPrevious",
@@ -112,7 +113,8 @@
 	{
 		"context": "Terminal",
 		"bindings": {
-			"space :": "workspace::NewTerminal",
+			"space :": "terminal_panel::Toggle",
+			"space /": "workspace::NewTerminal",
 			"space l T": "task::Rerun",
 			"ctrl-w j": "workspace::ActivatePaneLeft",
 			"ctrl-w k": "workspace::ActivatePaneDown",
@@ -123,7 +125,7 @@
 		},
 	},
 	{
-		"context": "GitPanel && vim_mode == normal",
+		"context": "GitPanel && !Editor && !Terminal",
 		"bindings": {
 			"space g g": "git_panel::Toggle",
 			"k": "menu::SelectNext",

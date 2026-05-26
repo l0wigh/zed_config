@@ -8,18 +8,20 @@
 	// UI boring stuff
 	"theme": {
 		"mode": "light",
-"light": "Sakura",
+		"light": "Sakura",
 		"dark": "Sakura",
 	},
 	"icon_theme": "Catppuccin Mocha",
-	"ui_font_family": "JetBrains Mono",
-	"buffer_font_family": "JetBrains Mono",
+	"ui_font_family": "IBM Plex Mono",
+	"buffer_font_family": "IBM Plex Mono",
 	"ui_font_size": 10,
 	"buffer_font_size": 10,
 	"current_line_highlight": "line",
 	"relative_line_numbers": "enabled",
 	"vertical_scroll_margin": 8,
 	"horizontal_scroll_margin": 8,
+	"cli_default_open_behavior": "existing_window",
+	"completion_menu_item_kind": "symbol",
 
 	// Some specific coding stuff
 	"hard_tabs": true,
@@ -61,6 +63,10 @@
 		"default_width": 300,
 	},
 
+	"terminal": {
+		"default_height": 250,
+	},
+
 	// No more lazygit !
 	"git_panel": {
 		"dock": "right",
@@ -90,7 +96,7 @@
 	// Really need this ?
 	"toolbar": {
 		"quick_actions": false,
-		"breadcrumbs": false,
+		"breadcrumbs": true,
 	},
 
 	// No need to blame myself, I know it's me
