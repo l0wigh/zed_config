@@ -8,7 +8,7 @@
 	// UI boring stuff
 	"theme": {
 		"mode": "system",
-"light": "Sakura",
+		"light": "Sakura",
 		"dark": "One Dark",
 	},
 	"ui_font_family": "IBM Plex Mono",
@@ -42,9 +42,10 @@
 	// Project panel (aka Nerdtree)
 	"project_panel": {
 		"dock": "right",
-		"default_width": 300,
+		"default_width": 250,
 		"hide_root": false,
 		"auto_fold_dirs": false,
+		"auto_reveal_entries": false,
 		"starts_open": true,
 		"scrollbar": {
 			"show": "never",
@@ -54,13 +55,13 @@
 	// Project Symbols
 	"outline_panel": {
 		"dock": "right",
-		"default_width": 300,
+		"default_width": 250,
 	},
 
 	// No collab for now...
 	"collaboration_panel": {
 		"dock": "right",
-		"default_width": 300,
+		"default_width": 250,
 	},
 
 	"terminal": {
@@ -70,7 +71,7 @@
 	// No more lazygit !
 	"git_panel": {
 		"dock": "right",
-		"default_width": 300,
+		"default_width": 250,
 	},
 
 	// Cleaner Titlebar
