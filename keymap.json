@@ -113,9 +113,8 @@
 	{
 		"context": "Terminal",
 		"bindings": {
-			"space :": "terminal_panel::Toggle",
-			"space /": "workspace::NewTerminal",
-			"space l T": "task::Rerun",
+			"ctrl :": "terminal_panel::Toggle",
+			"ctrl /": "workspace::NewTerminal",
 			"ctrl-w j": "workspace::ActivatePaneLeft",
 			"ctrl-w k": "workspace::ActivatePaneDown",
 			"ctrl-w l": "workspace::ActivatePaneUp",

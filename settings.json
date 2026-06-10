@@ -7,15 +7,15 @@
 
 	// UI boring stuff
 	"theme": {
-		"mode": "light",
-		"light": "Sakura",
-		"dark": "Sakura",
+		"mode": "system",
+"light": "Sakura",
+		"dark": "One Dark",
 	},
-	"icon_theme": "Catppuccin Mocha",
 	"ui_font_family": "IBM Plex Mono",
 	"buffer_font_family": "IBM Plex Mono",
+	"icon_theme": "Catppuccin Macchiato",
 	"ui_font_size": 10,
-	"buffer_font_size": 10,
+	"buffer_font_size": 9,
 	"current_line_highlight": "line",
 	"relative_line_numbers": "enabled",
 	"vertical_scroll_margin": 8,
