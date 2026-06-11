@@ -86,8 +86,6 @@
 		"show_user_picture": false,
 	},
 
-	"window_decorations": "server",
-
 	// Cleaner Tab bar
 	"tab_bar": {
 		"show_nav_history_buttons": false,
@@ -117,4 +115,7 @@
 	"scrollbar": {
 		"show": "never",
 	},
+
+	// Trying to hide the titlebar fully
+	"window_decorations": "server",
 }
