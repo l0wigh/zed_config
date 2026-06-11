@@ -77,21 +77,27 @@
 	// Cleaner Titlebar
 	"title_bar": {
 		"show_onboarding_banner": false,
-		"show_project_items": true,
+		"show_project_items": false,
 		"show_branch_name": false,
-		"show_user_menu": true,
+		"show_user_menu": false,
+		"show_menus": false,
+		"show_branch_status_icon": false,
+		"show_sign_in": false,
+		"show_user_picture": false,
 	},
+
+	"window_decorations": "server",
 
 	// Cleaner Tab bar
 	"tab_bar": {
 		"show_nav_history_buttons": false,
 		"show_tab_bar_buttons": false,
-		"show": true,
+		"show": false,
 	},
 
 	// Just so you know you can disable is
 	"status_bar": {
-		"experimental.show": true,
+		"experimental.show": false,
 	},
 
 	// Really need this ?
