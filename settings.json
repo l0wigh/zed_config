@@ -26,12 +26,45 @@
 	// Some specific coding stuff
 	"hard_tabs": true,
 	"tab_size": 4,
-	"languages": {
-		"TSX": {
-			"show_edit_predictions": true,
+	"format_on_save": "on",
+	"lsp": {
+		"vtsls": {
+			"settings": {
+				"typescript": {
+					"updateImportsOnFileMove": {
+						"enabled": "always",
+					},
+				},
+				"javascript": {
+					"updateImportsOnFileMove": {
+						"enabled": "always",
+					},
+				},
+			},
+			"enable_lsp_tasks": true,
 		},
+	},
+	"languages": {
 		"Python": {
 			"hard_tabs": false,
+		},
+		"JavaScript": {
+			"formatter": {
+				"external": {
+					"command": "prettier",
+					"arguments": ["--stdin-filepath", "{buffer_path}"],
+				},
+			},
+			"tab_size": 2,
+		},
+		"TypeScript": {
+			"formatter": {
+				"external": {
+					"command": "prettier",
+					"arguments": ["--stdin-filepath", "{buffer_path}"],
+				},
+			},
+			"tab_size": 2,
 		},
 	},
 
@@ -78,7 +111,7 @@
 	"title_bar": {
 		"show_onboarding_banner": false,
 		"show_project_items": true,
-		"show_branch_name": false,
+		"show_branch_name": true,
 		"show_user_menu": true,
 	},
 
@@ -103,7 +136,8 @@
 	// No need to blame myself, I know it's me
 	"git": {
 		"inline_blame": {
-			"enabled": false,
+			"enabled": true,
+			"location": "status_bar",
 		},
 	},
 

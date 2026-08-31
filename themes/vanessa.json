@@ -1,0 +1,153 @@
+{
+  "$schema": "https://zed.dev/schema/themes/v0.2.0.json",
+  "name": "Vanessa",
+  "author": "Thomas",
+  "themes": [
+    {
+      "name": "Vanessa",
+      "appearance": "dark",
+      "style": {
+        "border": "#2f2f2f",
+        "border.variant": "#2f2f2f",
+        "border.focused": "#d88bef",
+        "border.selected": "#2f2f2f",
+        "border.transparent": null,
+        "border.disabled": "#181818",
+        "elevated_surface.background": "#0a0a0a",
+        "surface.background": "#181818",
+        "background": "#202020",
+        "element.background": "#2f2f2f",
+        "element.hover": "#2f2f2f",
+        "element.active": "#d88bef",
+        "element.selected": "#2f2f2f",
+        "element.disabled": "#181818",
+        "drop_target.background": "#2f2f2f",
+        "ghost_element.background": null,
+        "ghost_element.hover": "#181818",
+        "ghost_element.active": "#454545",
+        "ghost_element.selected": "#2f2f2f",
+        "ghost_element.disabled": null,
+        "text": "#ffffff",
+        "text.muted": "#6a6666",
+        "text.placeholder": "#6a6666",
+        "text.disabled": "#454545",
+        "text.accent": "#d88bef",
+        "icon": "#a8d16f",
+        "icon.muted": "#6a6666",
+        "icon.disabled": "#454545",
+        "icon.placeholder": "#6a6666",
+        "icon.accent": "#d88bef",
+        "status_bar.background": "#0a0a0a",
+        "title_bar.background": "#0a0a0a",
+        "toolbar.background": "#202020",
+        "tab_bar.background": "#0a0a0a",
+        "tab.inactive_background": "#0a0a0a",
+        "tab.active_background": "#202020",
+        "search.match_background": "#454545",
+        "panel.background": "#0a0a0a",
+        "panel.focused_border": "#2f2f2f",
+        "pane_group.border": "#0a0a0a",
+        "scrollbar.thumb.background": "#2f2f2f",
+        "scrollbar.thumb.hover_background": "#454545",
+        "scrollbar.thumb.border": "#202020",
+        "scrollbar.track.background": "#202020",
+        "scrollbar.track.border": "#202020",
+        "editor.background": "#202020",
+        "editor.foreground": "#ffffff",
+        "editor.active_line.background": "#2f2f2f",
+        "editor.highlighted_line.background": "#2f2f2f",
+        "editor.line_number": "#6a6666",
+        "editor.active_line_number": "#d88bef",
+        "editor.invisible": "#454545",
+        "editor.wrap_guide": "#2f2f2f",
+        "editor.active_wrap_guide": "#2f2f2f",
+        "editor.gutter.background": "#202020",
+        "editor.indent_guide": "#2f2f2f",
+        "editor.indent_guide_active": "#6a6666",
+        "error": "#f56464",
+        "error.background": "#f56464",
+        "warning": "#f0cb67",
+        "warning.background": "#f0cb67",
+        "success": "#a8d16f",
+        "success.background": "#a8d16f",
+        "selection": "#454545",
+        "terminal.background": "#202020",
+        "terminal.foreground": "#ffffff",
+        "terminal.ansi.black": "#202020",
+        "terminal.ansi.red": "#f56464",
+        "terminal.ansi.green": "#a8d16f",
+        "terminal.ansi.yellow": "#f0cb67",
+        "terminal.ansi.blue": "#67a7f0",
+        "terminal.ansi.magenta": "#d067f0",
+        "terminal.ansi.cyan": "#a1dfff",
+        "terminal.ansi.white": "#ffffff",
+        "terminal.ansi.bright_black": "#6a6666",
+        "terminal.ansi.bright_red": "#f56464",
+        "terminal.ansi.bright_green": "#a8d16f",
+        "terminal.ansi.bright_yellow": "#f0cb67",
+        "terminal.ansi.bright_blue": "#67a7f0",
+        "terminal.ansi.bright_magenta": "#d88bef",
+        "terminal.ansi.bright_cyan": "#a1dfff",
+        "terminal.ansi.bright_white": "#ffffff",
+        "syntax": {
+          "comment": {
+            "color": "#6a6666",
+            "font_style": "italic"
+          },
+          "string": {
+            "color": "#f0cb67"
+          },
+          "number": {
+            "color": "#f56464"
+          },
+          "keyword": {
+            "color": "#d067f0"
+          },
+          "function": {
+            "color": "#67a7f0"
+          },
+          "variable": {
+            "color": "#a8d16f"
+          },
+          "type": {
+            "color": "#f564c5",
+            "font_style": "italic"
+          },
+          "boolean": {
+            "color": "#f56464"
+          },
+          "constant": {
+            "color": "#9966cc"
+          },
+          "operator": {
+            "color": "#f564c5"
+          }
+        },
+        "players": [
+          {
+            "cursor": "#A1FFF0",
+            "selection": "#454545",
+            "background": "#A1FFF0"
+          }
+        ],
+        "hint": "#67a7f0",
+        "panel.overlay_background": "#181818",
+        "panel.overlay_hover": "#202020",
+        "pane.focused_border": "#d88bef",
+        "link_text.hover": "#d88bef",
+        "editor.subheader.background": "#181818",
+        "minimap.thumb.background": "#2f2f2f",
+        "minimap.thumb.hover_background": "#454545",
+        "minimap.thumb.border": "#202020",
+        "version_control.added": "#a8d16f",
+        "version_control.deleted": "#f56464",
+        "version_control.modified": "#f0cb67",
+        "created": "#a8d16f",
+        "deleted": "#f56464",
+        "modified": "#f0cb67"
+      }
+    }
+  ],
+  "isUserGenerated": true,
+  "description": "Vanessa theme inspired by Lush scheme"
+}

@@ -58,6 +58,9 @@
 			"space :": "terminal_panel::Toggle",
 			"space e": "project_panel::Toggle",
 			"space m c": "workspace::CloseAllDocks",
+
+			"space p t l": "pane::DeploySearch",
+			"space p f": "file_finder::Toggle",
 		},
 	},
 	{
